@@ -10,3 +10,5 @@ the black give one card D numbers per each card. the output layer terns a card i
 so one think to note is 
 
 ```embedding -> attention -> feed forward ``` these are the model brin to think what will come and what the ouput is and so on.
+
+the final one is ouput that process happend insid the llm. 
